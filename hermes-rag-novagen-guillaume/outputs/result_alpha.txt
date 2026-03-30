@@ -1,0 +1,102 @@
+=== Alpha tuning terminé ===
+Queries utilisées : 200
+Meilleur alpha   : 0.65
+Meilleur nDCG@5  : 0.5201
+JSON sauvegardé  : outputs\alpha_tuning.json
+CSV sauvegardé   : outputs\alpha_tuning_curve.csv
+Plot sauvegardé  : outputs\alpha_tuning_curve.png
+
+Contenu JSON :
+{
+  "timestamp": "2026-03-23T23:14:34",
+  "config_path": "configs\\default.yaml",
+  "n_queries": 200,
+  "best_alpha": 0.65,
+  "best_ndcg5": 0.5201286720984043,
+  "curve": [
+    {
+      "alpha": 0.0,
+      "ndcg_at_5": 0.4425679923306414
+    },
+    {
+      "alpha": 0.05,
+      "ndcg_at_5": 0.44995499229189306
+    },
+    {
+      "alpha": 0.1,
+      "ndcg_at_5": 0.45936930412345556
+    },
+    {
+      "alpha": 0.15,
+      "ndcg_at_5": 0.46406423777536576
+    },
+    {
+      "alpha": 0.2,
+      "ndcg_at_5": 0.4739384508309727
+    },
+    {
+      "alpha": 0.25,
+      "ndcg_at_5": 0.47398234887419427
+    },
+    {
+      "alpha": 0.3,
+      "ndcg_at_5": 0.4826066137965183
+    },
+    {
+      "alpha": 0.35,
+      "ndcg_at_5": 0.4921796180427278
+    },
+    {
+      "alpha": 0.4,
+      "ndcg_at_5": 0.4907095338078517
+    },
+    {
+      "alpha": 0.45,
+      "ndcg_at_5": 0.4999878440645072
+    },
+    {
+      "alpha": 0.5,
+      "ndcg_at_5": 0.506710912536455
+    },
+    {
+      "alpha": 0.55,
+      "ndcg_at_5": 0.5168940902184989
+    },
+    {
+      "alpha": 0.6,
+      "ndcg_at_5": 0.5181050458104504
+    },
+    {
+      "alpha": 0.65,
+      "ndcg_at_5": 0.5201286720984043
+    },
+    {
+      "alpha": 0.7,
+      "ndcg_at_5": 0.5098483722319025
+    },
+    {
+      "alpha": 0.75,
+      "ndcg_at_5": 0.5075033996216218
+    },
+    {
+      "alpha": 0.8,
+      "ndcg_at_5": 0.504657670549253
+    },
+    {
+      "alpha": 0.85,
+      "ndcg_at_5": 0.4998326286359671
+    },
+    {
+      "alpha": 0.9,
+      "ndcg_at_5": 0.5014252459021794
+    },
+    {
+      "alpha": 0.95,
+      "ndcg_at_5": 0.5020476302485956
+    },
+    {
+      "alpha": 1.0,
+      "ndcg_at_5": 0.5012213010082871
+    }
+  ]
+}

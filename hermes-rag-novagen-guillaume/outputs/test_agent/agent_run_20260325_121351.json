@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-03-25T12:13:51",
+  "config_path": "configs/default.yaml",
+  "query": "Quel est le temps moyen au diagnostic ?",
+  "mock_vdr": false,
+  "decision": "answer",
+  "answer": "Réponse\nLe temps moyen au diagnostic mentionné dans le document semble être de 31,5 mois en moyenne, avec une médiane de 24,25 mois.\n\nSource principale\n- Document : final_ce_dental_caries\n- Page : 17\n- Corpus ID principal : 9\n\nExtrait\nFDA Summary of Case Characteristics Formulation reported: 238 Film only: 143 Tablet only: 48 Tablet and Film: 47 Indication for use: 194 Opioid Dependence: 173 Pain: 28 Time to Diagnosis: 136 Mean: 31.5 months Median: 24.25 months Range: 0.5-182 months 50% female Age: Mean: 41.8 years Median: 36.2 years Range: 18-71 years HCP reporting: 65/305 (~21%) Serious outcomes = 131 Number of teeth: 182 Two or more (e.g., \"teeth\"): 113 \"Majority\": 6 \"All\": 11\n\nConfiance\n0.85\n\nAutres résultats récupérés\n- corpus 14\n- corpus 871\n- corpus 853\n- corpus 1804",
+  "final_state": {
+    "run_id": "c9c1f8db-da92-491d-81c3-05ad36f6aa19",
+    "query": "Quel est le temps moyen au diagnostic ?",
+    "complexity": "simple",
+    "retrieved": [
+      {
+        "corpus_id": 9,
+        "score": 0.8135403920137682,
+        "payload": {
+          "corpus_id": 9,
+          "doc_id": "final_ce_dental_caries",
+          "page_number_in_doc": 17,
+          "markdown": "FDA\nSummary of Case Characteristics\nFormulation reported: 238\nFilm only: 143\nTablet only: 48\nTablet and Film: 47\nIndication for use: 194\nOpioid Dependence: 173\nPain: 28\nTime to Diagnosis: 136\nMean: 31.5 months\nMedian: 24.25 months\nRange: 0.5-182 months\n50%\nfemale\nAge:\nMean: 41.8 years\nMedian: 36.2 years\nRange: 18-71 years\nHCP reporting: 65/305 (~21%)\nSerious outcomes = 131\nNumber of teeth: 182\nTwo or more (e.g., \"teeth\"): 113\n\"Majority\": 6\n\"All\": 11"
+        },
+        "mode": "hybrid"
+      },
+      {
+        "corpus_id": 14,
+        "score": 0.42688642017883616,
+        "payload": {
+          "corpus_id": 14,
+          "doc_id": "final_ce_dental_caries",
+          "page_number_in_doc": 21,
+          "markdown": "FDA\nProduct-Specific Information DRUG X adheres to the moist buccal mucosa and will completely dissolve after application, usually Median dissolve time of DRUG Y was 5 minutes while the median dissolve time of DRUG Z was 12.5 minutes Mean in vivo dissolution time is 17.6 minutes for 8 mg tablet, 8.13 minutes for 2 mg tablet within 30 minutes The mean dissolution time (seconds) was 241 (cold beverage), 261 (hot beverage), 222 (room temperature water Dissolution testing described combination product needing 7 minutes to dissolve\n*Informaiin listed is from different products"
+        },
+        "mode": "hybrid"
+      },
+      {
+        "corpus_id": 871,
+        "score": 0.35,
+        "payload": {
+          "corpus_id": 871,
+          "doc_id": "UseofBayesianHierarchicalModelsinthePresentationofSubgroupAnalyses",
+          "page_number_in_doc": 3,
+          "markdown": "FDA\nDrug Trials Snapshots (DTS)\nwww.fda.gov"
+        },
+        "mode": "hybrid"
+      },
+      {
+        "corpus_id": 853,
+        "score": 0.3384561842936491,
+        "payload": {
+          "corpus_id": 853,
+          "doc_id": "UseofBayesianHierarchicalModelsinthePresentationofSubgroupAnalyses",
+          "page_number_in_doc": 13,
+          "markdown": "FDA\nConventional subgroup analysis (1 of 3)\nFibrinolytic agent Streptokinase Fibrin-specific Time to treatment <Median Overall 20,479 0.5 1.0\nNo. of Patients Subgroup Relative Risk Sex 15,696 Male Female 4,783 Age <75 yr 17,947 275 yr 2,532 Infarct location Anterior Other 8,933 11,400 Diabetes No 17,189 Yes 3,060 Prior Ml 17,745 No Yes 2,659 4,139 16,283 9,899 10,394"
+        },
+        "mode": "hybrid"
+      },
+      {
+        "corpus_id": 1804,
+        "score": 0.2653925642582323,
+        "payload": {
+          "corpus_id": 1804,
+          "doc_id": "CDER_SEND_Webinar_June_2020",
+          "page_number_in_doc": 21,
+          "markdown": "FDA\nCommon Issues with Standardization of Timing Variables\nnominal day aoes not allgn data Wiln tne study report summary\nIncorrect reporting of timing for tests or observations scheduled relative to dose\nIncorrect reporting of result from unscheduled tests or observations.\nwww.fda.gov"
+        },
+        "mode": "hybrid"
+      }
+    ],
+    "verification": {
+      "ok": true,
+      "confidence": 0.85,
+      "reason": "heuristic_support"
+    },
+    "answer": "Réponse\nLe temps moyen au diagnostic mentionné dans le document semble être de 31,5 mois en moyenne, avec une médiane de 24,25 mois.\n\nSource principale\n- Document : final_ce_dental_caries\n- Page : 17\n- Corpus ID principal : 9\n\nExtrait\nFDA Summary of Case Characteristics Formulation reported: 238 Film only: 143 Tablet only: 48 Tablet and Film: 47 Indication for use: 194 Opioid Dependence: 173 Pain: 28 Time to Diagnosis: 136 Mean: 31.5 months Median: 24.25 months Range: 0.5-182 months 50% female Age: Mean: 41.8 years Median: 36.2 years Range: 18-71 years HCP reporting: 65/305 (~21%) Serious outcomes = 131 Number of teeth: 182 Two or more (e.g., \"teeth\"): 113 \"Majority\": 6 \"All\": 11\n\nConfiance\n0.85\n\nAutres résultats récupérés\n- corpus 14\n- corpus 871\n- corpus 853\n- corpus 1804",
+    "decision": "answer",
+    "iterations": 0
+  }
+}

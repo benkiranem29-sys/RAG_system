@@ -1,0 +1,45 @@
+Timestamp: 2026-03-25T12:15:04
+Config: configs/default.yaml
+Query: Y a-t-il un signal hépatique émergent associé au médicament ?
+Mock VDR: False
+
+DECISION:
+answer_with_review
+
+ANSWER:
+Réponse
+La réponse à la question « Y a-t-il un signal hépatique émergent associé au médicament ? » semble être mentionnée dans le document DDI_Medication_Errors_CE_March_2020_DMEPA_and_ISMP_combined_slides_FINAL, page 72.
+
+Source principale
+- Document : DDI_Medication_Errors_CE_March_2020_DMEPA_and_ISMP_combined_slides_FINAL
+- Page : 72
+- Corpus ID principal : 805
+
+Extrait
+AMGEN 60 mg/mL Injection -For Subcutaneeus Use Only. Coherus. UDENYCA pegfilgrastim-cbav Injection 0.6 mL mg/ mg 0.5 mL Single-Dese Prefited Syringe Pegylated Recombiinan MethionylHuman Granulocyte Colony Stimdlatnng Factor PEG-mmetUGG-SFF derived from É. cok One mg 10 ml single-dose Prefilld Syringe For Subcutaneous Use Sterite Solutice- No Presenvative 25 ISMP ADVANCING MEDICATION SAFETY July 18, 2019 Volume 24 Issue 14 Acute Care SCMPMedication Safety Alert! R R Edunation tha Uialthaara Communitu Abaui Cala Madination Denationn Your Reports at Work SAFETY briefs New recommendations to improve drug allergy capture and clinical decision support Prolia-Udenyca look-alike update. We continue to receive reports about potential look-alike mix-ups between cartons of PROLIA (denosumab; Amgen), an osteo- porosis drug, and UDENYCA (pegfilgrastim- cbqv; Coherus BioSciances), biosimilar leukocyte growth factor associated with the reference pegfilgrastim product, NEULASTA. The US Food and Drug Administration (FDA) initially approved Prolia in 2010. Udenyca was approved in November 2018, and since its launch in January, we have received 12 reports of potential mix-ups. None of the reports hav...
+
+Confiance
+0.95
+
+Autres résultats récupérés
+- corpus 1076
+- corpus 2051
+- corpus 851
+- corpus 1142
+- corpus 425
+- corpus 1210
+- corpus 1913
+- corpus 2214
+
+Résumé métier:
+Template: EMA_rapid_safety_update_v2
+
+- signal_type: hepatic
+- molecule: NVG-047
+- effect: None
+- date_range: 2022-03-01:2024-03-01
+- meddra_codes: [10019663, 10067125, 10001551, 10003481, 10072268]
+- count: 47
+- serious_pct: 66
+- trend: [6, 9, 14, 18]
+- pseudonymized: True

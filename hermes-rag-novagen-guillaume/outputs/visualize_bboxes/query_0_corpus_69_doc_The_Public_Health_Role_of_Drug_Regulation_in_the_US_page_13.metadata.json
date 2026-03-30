@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-03-24T00:40:07",
+  "split": "test",
+  "query_id": 0,
+  "query_text": "In which year were the Kefauver-Harris Amendments passed to make randomized controlled trials the standard for evaluating clinical efficacy?",
+  "corpus_id": 69,
+  "doc_id": "The_Public_Health_Role_of_Drug_Regulation_in_the_US",
+  "page_number_in_doc": 13,
+  "score": 2,
+  "n_boxes": 1,
+  "bounding_boxes": [
+    {
+      "annotator": 0,
+      "x1": 57,
+      "x2": 1982,
+      "y1": 13,
+      "y2": 1338
+    }
+  ],
+  "image_path": "outputs\\visualize_bboxes\\query_0_corpus_69_doc_The_Public_Health_Role_of_Drug_Regulation_in_the_US_page_13.png"
+}

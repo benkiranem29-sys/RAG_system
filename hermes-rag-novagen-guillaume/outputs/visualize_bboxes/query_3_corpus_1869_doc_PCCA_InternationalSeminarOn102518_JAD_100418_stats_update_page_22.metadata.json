@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-03-24T00:41:16",
+  "split": "test",
+  "query_id": 3,
+  "query_text": "effect of modifications to the FDA's 503B bulk substances list on availability of compounded medications for patients",
+  "corpus_id": 1869,
+  "doc_id": "PCCA_InternationalSeminarOn102518_JAD_100418_stats_update",
+  "page_number_in_doc": 22,
+  "score": 1,
+  "n_boxes": 1,
+  "bounding_boxes": [
+    {
+      "annotator": 0,
+      "x1": 158,
+      "x2": 1666,
+      "y1": 791,
+      "y2": 1032
+    }
+  ],
+  "image_path": "outputs\\visualize_bboxes\\query_3_corpus_1869_doc_PCCA_InternationalSeminarOn102518_JAD_100418_stats_update_page_22.png"
+}

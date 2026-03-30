@@ -1,0 +1,26 @@
+query_id,query,mode,ndcg_at_5,top_5,n_relevant_docs
+6,Identify the FDA programs focused on enhancing access to generic medications and explain how these initiatives connect with actions taken to address the opioid epidemic.,hybrid,0.0,"[2005, 2050, 995, 1998, 1]",6
+8,Examine how the FDA's 2017 regulatory decisions and approaches to patient counseling aligned with the changing trends in opioid overdose fatalities.,hybrid,0.0,"[1184, 866, 1, 977, 1979]",2
+13,How do past performance data influence the development of future regulatory approaches for approving generic drugs?,hybrid,0.0,"[731, 550, 708, 704, 580]",7
+25,What steps does the FDA take to ensure biosimilar products are safe and effective before approval?,hybrid,0.0,"[2040, 2037, 2046, 2042, 2045]",6
+27,"What are the FDA's key initiatives introduced between 2009 and 2018 to address medication errors and opioid-related public health challenges, and what specific measures do they include?",hybrid,0.0,"[2173, 2197, 63, 822, 1972]",7
+28,Explain the regulatory differences between biosimilar and interchangeable biologic products according to the U.S. FDA.,hybrid,0.0,"[2037, 2283, 2039, 2036, 2040]",7
+33,Examine the patterns in global first-in-the-world drug approvals and explore the reasons behind the United States' leading role relative to the European Union and Japan.,hybrid,0.0,"[581, 1765, 556, 555, 1004]",9
+35,Compare the economic and ethical approaches to addressing antimicrobial resistance in terms of their focus on individual versus collective responsibilities.,hybrid,0.0,"[1378, 1623, 1518, 1630, 1622]",7
+38,U.S. regulatory data protection duration for biologics,hybrid,0.0,"[1000, 2151, 383, 2150, 1762]",5
+56,Summarize the key strategies the FDA implemented to balance rapid treatment access with public safety during the pandemic.,hybrid,0.0,"[1234, 2082, 2275, 2085, 2305]",15
+72,How do patent linkage and data exclusivity differ in their impact on generic drug approval and access to affordable medicines?,hybrid,0.0,"[547, 578, 545, 556, 543]",5
+89,Identify the main reasons for Refuse-to-Receive decisions in Abbreviated New Drug Applications submitted to the FDA.,hybrid,0.0,"[154, 158, 704, 131, 935]",3
+91,Explain how interdisciplinary collaboration contributes to regulatory consistency in drug approval processes.,hybrid,0.0,"[2245, 918, 101, 703, 1165]",5
+94,What impact has the introduction of GDUFA had on the effectiveness and standards of generic drug submissions in the U.S.?,hybrid,0.0,"[724, 704, 717, 1207, 925]",11
+111,In what ways could the existing healthcare payment system play a role in the rise of opioid misuse across the United States?,hybrid,0.0,"[1098, 1053, 2096, 2197, 59]",3
+113,prescription drugs included vs excluded under DSCSA,hybrid,0.0,"[279, 1192, 247, 242, 392]",2
+115,List the key milestones related to naloxone's over-the-counter approval mentioned between December 2018 and January 2019.,hybrid,0.0,"[1184, 2050, 2072, 2078, 1070]",1
+116,Explain the symbolism of the three interlocking arrows in FDA's regulatory framework,hybrid,0.0,"[1140, 1117, 721, 101, 2259]",1
+122,"Describe how the FDA manages the dual challenge of preventing opioid misuse while ensuring sufficient availability of injectable opioids in medical settings, outlining the specific measures referenced in the text.",hybrid,0.0,"[2173, 2192, 2180, 2184, 1187]",19
+128,Identify the scientific fields underpinning the FDA's assessment of medical products and describe the role each plays in guaranteeing the safety and effectiveness of drugs.,hybrid,0.0,"[87, 96, 1246, 180, 168]",4
+139,FDA CDER strategic modernization efforts in drug development lifecycle oversight,hybrid,0.0,"[1215, 1953, 908, 1959, 2089]",1
+141,Explain how the FDA balances regulatory oversight with ensuring patient access to medications during public health crises.,hybrid,0.0,"[1907, 73, 1881, 820, 1187]",11
+146,In what ways does the FDA's comprehensive strategy respond to the multifaceted challenges of the opioid epidemic at various societal levels?,hybrid,0.0,"[2173, 54, 2192, 829, 1984]",8
+150,Analyze the implications of discrepancies between textual data and visual representations in regulatory reporting accuracy.,hybrid,0.0,"[771, 2132, 901, 770, 1111]",1
+157,What approaches did CDER take to maintain a balance between advancing innovation and ensuring safety in drug regulation during 2017-2018?,hybrid,0.0,"[1942, 1958, 997, 52, 64]",8

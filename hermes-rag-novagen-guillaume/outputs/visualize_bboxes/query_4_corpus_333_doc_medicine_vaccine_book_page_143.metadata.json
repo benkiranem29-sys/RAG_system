@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-03-24T00:41:31",
+  "split": "test",
+  "query_id": 4,
+  "query_text": "Does the Bolar exception help reduce the time it takes for generic drugs to reach the market after a patent expires?",
+  "corpus_id": 333,
+  "doc_id": "medicine_vaccine_book",
+  "page_number_in_doc": 143,
+  "score": 2,
+  "n_boxes": 2,
+  "bounding_boxes": [
+    {
+      "annotator": 0,
+      "x1": 145,
+      "x2": 1097,
+      "y1": 695,
+      "y2": 938
+    },
+    {
+      "annotator": 1,
+      "x1": 123,
+      "x2": 1125,
+      "y1": 365,
+      "y2": 1066
+    }
+  ],
+  "image_path": "outputs\\visualize_bboxes\\query_4_corpus_333_doc_medicine_vaccine_book_page_143.png"
+}

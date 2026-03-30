@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-03-24T00:40:37",
+  "split": "test",
+  "query_id": 2,
+  "query_text": "Explain the factors contributing to the reduction in Refuse to Receive rates for ANDAs under GDUFA II compared to GDUFA I.",
+  "corpus_id": 1127,
+  "doc_id": "AAMGRxBiosimsSept2018_UHL",
+  "page_number_in_doc": 12,
+  "score": 1,
+  "n_boxes": 2,
+  "bounding_boxes": [
+    {
+      "annotator": 0,
+      "x1": 381,
+      "x2": 2281,
+      "y1": 128,
+      "y2": 1473
+    },
+    {
+      "annotator": 1,
+      "x1": 296,
+      "x2": 2389,
+      "y1": 71,
+      "y2": 1480
+    }
+  ],
+  "image_path": "outputs\\visualize_bboxes\\query_2_corpus_1127_doc_AAMGRxBiosimsSept2018_UHL_page_12.png"
+}

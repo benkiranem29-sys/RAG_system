@@ -1,0 +1,26 @@
+query_id,query,mode,ndcg_at_5,top_5,n_relevant_docs
+6,Identify the FDA programs focused on enhancing access to generic medications and explain how these initiatives connect with actions taken to address the opioid epidemic.,text,0.0,"[2005, 1, 2004, 1146, 706]",6
+8,Examine how the FDA's 2017 regulatory decisions and approaches to patient counseling aligned with the changing trends in opioid overdose fatalities.,text,0.0,"[866, 1, 977, 23, 1999]",2
+13,How do past performance data influence the development of future regulatory approaches for approving generic drugs?,text,0.0,"[383, 714, 400, 704, 375]",7
+23,"What specific workshops and forums has the FDA conducted to tackle issues in generic drug development, and what were their individual areas of emphasis?",text,0.0,"[1153, 734, 1154, 140, 1146]",1
+27,"What are the FDA's key initiatives introduced between 2009 and 2018 to address medication errors and opioid-related public health challenges, and what specific measures do they include?",text,0.0,"[2173, 88, 62, 2097, 1972]",7
+28,Explain the regulatory differences between biosimilar and interchangeable biologic products according to the U.S. FDA.,text,0.0,"[2037, 2029, 2027, 2039, 2036]",7
+33,Examine the patterns in global first-in-the-world drug approvals and explore the reasons behind the United States' leading role relative to the European Union and Japan.,text,0.0,"[2297, 1667, 537, 546, 2083]",9
+35,Compare the economic and ethical approaches to addressing antimicrobial resistance in terms of their focus on individual versus collective responsibilities.,text,0.0,"[1518, 1477, 1378, 1622, 1671]",7
+48,"What enhancements did GDUFA II implement to streamline the generic drug approval process, and how do these changes impact the roles and obligations of both sponsors and the FDA?",text,0.0,"[724, 961, 1207, 704, 1208]",24
+52,Does the FDA prioritize early manufacturer notification as part of its strategy to address drug shortages?,text,0.0,"[1205, 1271, 2187, 1088, 195]",2
+56,Summarize the key strategies the FDA implemented to balance rapid treatment access with public safety during the pandemic.,text,0.0,"[2275, 2082, 2305, 993, 823]",15
+57,How might the integration of decentralized clinical trials and digital health technologies reshape patient accessibility and data integrity in future drug development?,text,0.0,"[2309, 2308, 417, 1111, 1619]",2
+62,contrasting clinical investigator and IRB compliance trends in FDA warning letters 2014-2017,text,0.0,"[237, 808, 1259, 1914, 2118]",1
+72,How do patent linkage and data exclusivity differ in their impact on generic drug approval and access to affordable medicines?,text,0.0,"[545, 549, 547, 543, 577]",5
+73,Describe the main elements of the shared accountability framework established in GDUFA II to enhance the generic drug approval process.,text,0.0,"[1207, 704, 958, 962, 719]",4
+78,Explain how the hierarchical pyramid model supports the FDA's biosimilar approval process.,text,0.0,"[2040, 2042, 2292, 2037, 902]",2
+80,Explain how the FDA's Office of Generic Drugs improved communication and transparency with stakeholders in 2018.,text,0.0,"[714, 704, 962, 60, 141]",7
+87,Explain how the use of color and typography in medication labeling influences the likelihood of medication errors.,text,0.0,"[736, 744, 791, 806, 759]",16
+89,Identify the main reasons for Refuse-to-Receive decisions in Abbreviated New Drug Applications submitted to the FDA.,text,0.0,"[131, 935, 158, 1126, 690]",3
+90,Determine the number of months that elapsed between the initial FDA workshop on opioid packaging and the cutoff date for submitting stakeholder feedback to the public docket.,text,0.0,"[2006, 2069, 2059, 1975, 827]",2
+91,Explain how interdisciplinary collaboration contributes to regulatory consistency in drug approval processes.,text,0.0,"[101, 1165, 1217, 376, 80]",5
+94,What impact has the introduction of GDUFA had on the effectiveness and standards of generic drug submissions in the U.S.?,text,0.0,"[704, 1207, 724, 684, 134]",11
+96,"What factors could explain the rapid increase in formal meeting requests between 2014 and 2017, and what implications does this have for FDA resources?",text,0.0,"[2217, 698, 2292, 2161, 1008]",2
+102,"How do submission patterns of ANDAs in 2017 compare to regulatory actions in 2018, and what does this reveal about the FDA review timeline?",text,0.0,"[1174, 1132, 148, 129, 1127]",1
+111,In what ways could the existing healthcare payment system play a role in the rise of opioid misuse across the United States?,text,0.0,"[2058, 2194, 1075, 2070, 1081]",3

@@ -1,0 +1,52 @@
+project:
+  name: hermes-vidore-agentic-rag
+  seed: 42
+
+paths:
+  data_dir: data/vidore
+  audit_dir: audit
+  outputs_dir: outputs
+
+qdrant:
+  url: http://localhost:6333
+  api_key: null
+  text_collection: vidore_text
+  vdr_collection: vidore_vdr
+
+retrieval:
+  top_k: 5
+  candidate_pool: 50
+  alpha: 0.65
+
+text:
+  model_name: intfloat/multilingual-e5-base
+  max_length: 512
+  device: cuda
+  batch_size: 8
+
+vdr:
+  enabled: true
+  mock: false
+  backend: colpali_hf
+  model_name: vidore/colpali-v1.3-hf
+  device_map: cuda
+  torch_dtype: float16
+  batch_size: 1
+
+agent:
+  max_iterations: 4
+  uncertainty_threshold: 0.45
+  escalation_keywords:
+    - signal
+    - risque
+    - emergent
+    - emerging
+    - compare
+    - facteurs
+    - factors
+    - trend
+    - tendance
+
+logging:
+  audit_path: audit/events.jsonl
+  hash_path: audit/last_hash.txt

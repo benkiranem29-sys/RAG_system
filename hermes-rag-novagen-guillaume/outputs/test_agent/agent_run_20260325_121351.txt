@@ -1,0 +1,28 @@
+Timestamp: 2026-03-25T12:13:51
+Config: configs/default.yaml
+Query: Quel est le temps moyen au diagnostic ?
+Mock VDR: False
+
+DECISION:
+answer
+
+ANSWER:
+Réponse
+Le temps moyen au diagnostic mentionné dans le document semble être de 31,5 mois en moyenne, avec une médiane de 24,25 mois.
+
+Source principale
+- Document : final_ce_dental_caries
+- Page : 17
+- Corpus ID principal : 9
+
+Extrait
+FDA Summary of Case Characteristics Formulation reported: 238 Film only: 143 Tablet only: 48 Tablet and Film: 47 Indication for use: 194 Opioid Dependence: 173 Pain: 28 Time to Diagnosis: 136 Mean: 31.5 months Median: 24.25 months Range: 0.5-182 months 50% female Age: Mean: 41.8 years Median: 36.2 years Range: 18-71 years HCP reporting: 65/305 (~21%) Serious outcomes = 131 Number of teeth: 182 Two or more (e.g., "teeth"): 113 "Majority": 6 "All": 11
+
+Confiance
+0.85
+
+Autres résultats récupérés
+- corpus 14
+- corpus 871
+- corpus 853
+- corpus 1804

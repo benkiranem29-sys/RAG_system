@@ -1,0 +1,26 @@
+query_id,query,mode,ndcg_at_5,top_5,n_relevant_docs
+6,Identify the FDA programs focused on enhancing access to generic medications and explain how these initiatives connect with actions taken to address the opioid epidemic.,vdr,0.0,"[2005, 2050, 995, 1998, 832]",6
+8,Examine how the FDA's 2017 regulatory decisions and approaches to patient counseling aligned with the changing trends in opioid overdose fatalities.,vdr,0.0,"[1184, 1979, 1187, 829, 1042]",2
+13,How do past performance data influence the development of future regulatory approaches for approving generic drugs?,vdr,0.0,"[731, 550, 708, 580, 545]",7
+15,patterns in SEND usage growth for investigational new drug applications from 2017 to 2019,vdr,0.0,"[1835, 1837, 1839, 1813, 2008]",2
+24,Analyze trends in NDA and BLA approval rates from 2010 to 2019 and their implications for regulatory efficiency,vdr,0.0,"[1786, 2168, 1015, 1017, 2170]",5
+25,What steps does the FDA take to ensure biosimilar products are safe and effective before approval?,vdr,0.0,"[2040, 2037, 2046, 2045, 2290]",6
+27,"What are the FDA's key initiatives introduced between 2009 and 2018 to address medication errors and opioid-related public health challenges, and what specific measures do they include?",vdr,0.0,"[2197, 63, 2173, 822, 2007]",7
+28,Explain the regulatory differences between biosimilar and interchangeable biologic products according to the U.S. FDA.,vdr,0.0,"[2283, 2037, 2039, 2036, 2035]",7
+33,Examine the patterns in global first-in-the-world drug approvals and explore the reasons behind the United States' leading role relative to the European Union and Japan.,vdr,0.0,"[581, 1765, 556, 555, 1004]",9
+35,Compare the economic and ethical approaches to addressing antimicrobial resistance in terms of their focus on individual versus collective responsibilities.,vdr,0.0,"[1378, 1623, 1630, 1621, 1340]",7
+38,U.S. regulatory data protection duration for biologics,vdr,0.0,"[1000, 2151, 383, 2150, 1762]",5
+46,List the key stakeholders involved in transforming the clinical research system to be more patient-centered and efficient.,vdr,0.0,"[78, 1204, 1215, 1611, 2305]",5
+51,What percentage of drug approvals in 2020 were for orphan drugs?,vdr,0.0,"[2250, 2249, 1766, 1765, 2248]",1
+56,Summarize the key strategies the FDA implemented to balance rapid treatment access with public safety during the pandemic.,vdr,0.0,"[1234, 2082, 2085, 1094, 838]",15
+70,pharmaceutical manufacturing innovation regulatory efforts 2017,vdr,0.0,"[2264, 916, 1165, 516, 1769]",5
+74,FDA regulatory framework for biosimilar and interchangeable biological products,vdr,0.0,"[2037, 2206, 2036, 2040, 2039]",4
+82,List the common data quality issues in nonclinical submissions using CDISC-SEND standards that affect regulatory review and data analysis,vdr,0.0,"[1849, 1813, 1833, 1824, 1846]",7
+89,Identify the main reasons for Refuse-to-Receive decisions in Abbreviated New Drug Applications submitted to the FDA.,vdr,0.0,"[154, 158, 704, 2253, 1772]",3
+91,Explain how interdisciplinary collaboration contributes to regulatory consistency in drug approval processes.,vdr,0.0,"[2245, 918, 703, 917, 516]",5
+94,What impact has the introduction of GDUFA had on the effectiveness and standards of generic drug submissions in the U.S.?,vdr,0.0,"[724, 717, 925, 1148, 704]",11
+100,Explain how the FDA's research efforts on prescription drug promotion may influence the development of future regulatory policies.,vdr,0.0,"[837, 1246, 60, 983, 1198]",4
+107,Describe the impact of incorrectly populating LBSTRESN in SEND datasets on the accuracy of data interpretation during regulatory evaluations.,vdr,0.0,"[1797, 1809, 1819, 1827, 1837]",1
+111,In what ways could the existing healthcare payment system play a role in the rise of opioid misuse across the United States?,vdr,0.0,"[1098, 1053, 2096, 2197, 59]",3
+113,prescription drugs included vs excluded under DSCSA,vdr,0.0,"[1192, 279, 247, 242, 392]",2
+115,List the key milestones related to naloxone's over-the-counter approval mentioned between December 2018 and January 2019.,vdr,0.0,"[1184, 2072, 2078, 1070, 833]",1

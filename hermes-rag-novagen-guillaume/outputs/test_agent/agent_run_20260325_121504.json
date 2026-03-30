@@ -1,0 +1,123 @@
+{
+  "timestamp": "2026-03-25T12:15:04",
+  "config_path": "configs/default.yaml",
+  "query": "Y a-t-il un signal hépatique émergent associé au médicament ?",
+  "mock_vdr": false,
+  "decision": "answer_with_review",
+  "answer": "Réponse\nLa réponse à la question « Y a-t-il un signal hépatique émergent associé au médicament ? » semble être mentionnée dans le document DDI_Medication_Errors_CE_March_2020_DMEPA_and_ISMP_combined_slides_FINAL, page 72.\n\nSource principale\n- Document : DDI_Medication_Errors_CE_March_2020_DMEPA_and_ISMP_combined_slides_FINAL\n- Page : 72\n- Corpus ID principal : 805\n\nExtrait\nAMGEN 60 mg/mL Injection -For Subcutaneeus Use Only. Coherus. UDENYCA pegfilgrastim-cbav Injection 0.6 mL mg/ mg 0.5 mL Single-Dese Prefited Syringe Pegylated Recombiinan MethionylHuman Granulocyte Colony Stimdlatnng Factor PEG-mmetUGG-SFF derived from É. cok One mg 10 ml single-dose Prefilld Syringe For Subcutaneous Use Sterite Solutice- No Presenvative 25 ISMP ADVANCING MEDICATION SAFETY July 18, 2019 Volume 24 Issue 14 Acute Care SCMPMedication Safety Alert! R R Edunation tha Uialthaara Communitu Abaui Cala Madination Denationn Your Reports at Work SAFETY briefs New recommendations to improve drug allergy capture and clinical decision support Prolia-Udenyca look-alike update. We continue to receive reports about potential look-alike mix-ups between cartons of PROLIA (denosumab; Amgen), an osteo- porosis drug, and UDENYCA (pegfilgrastim- cbqv; Coherus BioSciances), biosimilar leukocyte growth factor associated with the reference pegfilgrastim product, NEULASTA. The US Food and Drug Administration (FDA) initially approved Prolia in 2010. Udenyca was approved in November 2018, and since its launch in January, we have received 12 reports of potential mix-ups. None of the reports hav...\n\nConfiance\n0.95\n\nAutres résultats récupérés\n- corpus 1076\n- corpus 2051\n- corpus 851\n- corpus 1142\n- corpus 425\n- corpus 1210\n- corpus 1913\n- corpus 2214\n\nRésumé métier:\nTemplate: EMA_rapid_safety_update_v2\n\n- signal_type: hepatic\n- molecule: NVG-047\n- effect: None\n- date_range: 2022-03-01:2024-03-01\n- meddra_codes: [10019663, 10067125, 10001551, 10003481, 10072268]\n- count: 47\n- serious_pct: 66\n- trend: [6, 9, 14, 18]\n- pseudonymized: True",
+  "final_state": {
+    "run_id": "923b7bac-30ad-4167-bd48-7198ce00f227",
+    "query": "Y a-t-il un signal hépatique émergent associé au médicament ?",
+    "complexity": "complex",
+    "refined_query": "Y a-t-il un signal hépatique émergent associé au médicament ? structured evidence risk factors severity",
+    "retrieved": [
+      {
+        "corpus_id": 805,
+        "score": 0.65,
+        "payload": {
+          "corpus_id": 805,
+          "doc_id": "DDI_Medication_Errors_CE_March_2020_DMEPA_and_ISMP_combined_slides_FINAL",
+          "page_number_in_doc": 72,
+          "markdown": "AMGEN 60 mg/mL Injection -For Subcutaneeus Use Only. Coherus. UDENYCA pegfilgrastim-cbav Injection 0.6 mL mg/ mg 0.5 mL Single-Dese Prefited Syringe Pegylated Recombiinan MethionylHuman Granulocyte Colony Stimdlatnng Factor PEG-mmetUGG-SFF derived from É. cok One mg 10 ml single-dose Prefilld Syringe For Subcutaneous Use Sterite Solutice- No Presenvative\n25\nISMP\nADVANCING MEDICATION\nSAFETY\nJuly 18, 2019 Volume 24 Issue 14\nAcute Care SCMPMedication Safety Alert! R R Edunation tha Uialthaara Communitu Abaui Cala Madination Denationn\nYour Reports at Work\nSAFETY briefs\nNew recommendations to improve drug allergy capture and clinical decision support\nProlia-Udenyca look-alike update. We continue to receive reports about potential look-alike mix-ups between cartons of PROLIA (denosumab; Amgen), an osteo- porosis drug, and UDENYCA (pegfilgrastim- cbqv; Coherus BioSciances), biosimilar leukocyte growth factor associated with the reference pegfilgrastim product, NEULASTA. The US Food and Drug Administration (FDA) initially approved Prolia in 2010. Udenyca was approved in November 2018, and since its launch in January, we have received 12 reports of potential mix-ups. None of the reports have mentioned an actual error involving patient. However, as reported in our May 23, 2019 issue, we have received reports of dispensing and drug storage errors. In several cases, Prolia syringe car- ton was stocked in place of Udenyca, and vice versa, in automated dispensing cabinet infusion sites\nin\nPatient Satety, convened by ECRI Institute, has released new report on drug alle\nH\ninteractions and how clinical decision support (CDS) and hea\ninformation technology (IT) can be used to improve safety. 'hh rep\nSafe Practices for Drug Allergies-Using CDS and Health\npresents the findings of a multistakeholder workgroup composed\nmembers from the Partnership, including healthcare provide\nmembers from professional and patient safety organizations, safety and qua\nadvocates, health IT developers, and academic researchers. The workgroup\nco-chaired by ISMP President Michael Cohen and ISMP Medication Safety Specia\nChristina Michalek and funded in part by the Gordon and Betty Moore Foundati\nThe report sets forth evidence-based safe practices and suggested implementat\nstrategies for using technology to standardize allergy documentation, enabling C\ntools to provide more actionable allergy information, monitoring alerts\neffectiveness, and engaging patients. A summary of key highlights from the rep\nThanks to your reporting, Coherus BioSciences sub- mitted a revised carton label to the US Food and Drug Administration (FDA) for its product, UDENYCA (pegfilgrastin-cbqy) a biosim- ilar leukocyte growth factor associated with the reference pegfilgrastim product, NEULASTA. The revision was recently approved. ISMP had received several reports last year about the potential for confusion with PROLIA (denosumab; Amgen), an osteoporosis drug. Two actual errors were reported in which patients received the wrong drug. Figure 1 shows the carton label similarities between\nUdenyca and Prolia while Figure 2 shows the revised carton label. While the com- pany works to implement the new pack- aging, cartons of Udenyca will be shipped with a bright orange-red warning sticker affixed to the carton (Figure 3).\nFigure 1. Former green carton label for Udenyca\n(bottom) led to confusion with Prolia cartons (top).\n| Coherus | Injection NDC 70174-111110111 |  |  |\n|  | Injection |  |  |\n| 6 mp/ 0.6 mL | mg 0,G Single-Dase Prefilee Syringe For Subcutaneous Use Sterds Salution- No Presenative | Methionyl Human Granuloyte CalonyStmalatin factor from c.c | Oneimg/0 mL singe-ddoee Prefilld Syringe |\n|  | Figure 2. Recently approved color Idonyee contracte with Drolia corton |  | labol ahove change for |\nImportance of Drug Allergy Information and CDS Tools\nTimely access to accurate, up-to-date drug allergy information is critical to av\npotentially life-threatening adverse drug reactions that can delay the delivery of\nappropriate treatment, necessitate additional treatments, increase care costs,\nnegatively impact patient outcomes. To facilitate the appropriate triggering of ale\nthe information must be documented using the correct allergy terminology, coo\nproperly, and captured in standard location. Outdated allergy information m\nalso be removed from the patient's list of active allergies.\ncontinued on page 2-Drug aller\nFigure 2. Recently approved color change for\nUdenyca contrasts with Prolia carton label above.\n22nd Annual ISMP Cheers Awards Nominations\nIn our ongoing effort to improve patient safety, ISMP takes great joy in recognizing others who share this same vision for the future. Each year, ISMP celebrates individuals institutions, and groups that have demonstrated exemplary commitment to the continued science and study of medication safety through innovative and creative projects educational efforts, standard setting, and/or research. The celebrated winners wil receive an ISMP Cheers Award, which will be presented during an evening ceremony in early December of each year-more to follow on the gala!\nNominations for this year's Cheers Awards will be accepted through September 6 ISMP accepts external nominations, including self-nominations. The prestigious Awards spotlight efforts from all healthcare disciplines, and winners have included represent atives from hospitals, health systems, long-term care, ambulatory care, community pharmacies, professional associations, federal and state agencies, as well as individua advocates. Cheers Award winners demonstrate willingness to share learning beyond the organization (e.g., professional presentations; articles in peer-reviewed publications tools shared on the internet; willingness to share learning in ISMP newsletters). submit nomination, visit: www.ismp.orr/nodee/3.6..\nFigure 1. Package similarity has led to dispansing and storage errors.\nThe reports all indicate that the similar appearance of the outer cartons of these medications increases the risk of med- ication error (Figure 1). Each carton holds a single syringe. Each outer carton has sim- ilar green and white coloring, and the pack- aging appears to be of similar size and dimension. Both medications are marked ffor subcutaneous use.\" The concentration for each drug is listed in green circle in the same location. Both concentrations include the numbers 6 and 0, which one on\nFigure 3. An orange-red sticker will be affixed to the original Udenyca carton until the new packaging is available. The sticker reminds practitioners to verify the product name and strength before use.\nwww.ismp.org I 73"
+        },
+        "mode": "hybrid"
+      },
+      {
+        "corpus_id": 1076,
+        "score": 0.6207312964217773,
+        "payload": {
+          "corpus_id": 1076,
+          "doc_id": "SearchforBalanceFDAsApproachtotheOpioidsCrisis_79",
+          "page_number_in_doc": 40,
+          "markdown": "Translate the Approved RX Product Label.... Deppooee Tables USP CLINICAL PHARMACOLOGGY INDICATIONS AND USAGE DESCRIPTION FRECAUTIONS WARNINGS ADVERSE REACTIONS OVERDOSAGE HOW SUFFLIED DOSAGE AND ADLENISTRATION\nFDA\nEMPTY TABLE"
+        },
+        "mode": "hybrid"
+      },
+      {
+        "corpus_id": 2051,
+        "score": 0.5871376557970396,
+        "payload": {
+          "corpus_id": 2051,
+          "doc_id": "OngoingFDAWorkRelatedtoOpioidOverdosePrevention",
+          "page_number_in_doc": 10,
+          "markdown": "Translate the Approved RX Product Label.... Deppooee Tables USP CLINICAL PHARMACOLOGGY INDICATIONS AND USAGE DESCRIPTION FRECAUTIONS WARNINGS ADVERSE REACTIONS OVERDOSAGE HOW SUFFLIED DOSAGE AND ADLENISTRATION\nFDA\nEMPTY TABLE"
+        },
+        "mode": "hybrid"
+      },
+      {
+        "corpus_id": 851,
+        "score": 0.35,
+        "payload": {
+          "corpus_id": 851,
+          "doc_id": "UseofBayesianHierarchicalModelsinthePresentationofSubgroupAnalyses",
+          "page_number_in_doc": 11,
+          "markdown": "FDA\nHeterogeneous Treatment Effects (HTE)\nwww.fda.gov"
+        },
+        "mode": "hybrid"
+      },
+      {
+        "corpus_id": 1142,
+        "score": 0.3453549288518294,
+        "payload": {
+          "corpus_id": 1142,
+          "doc_id": "AAMGRxBiosimsSept2018_UHL",
+          "page_number_in_doc": 26,
+          "markdown": "|  | NOTABLE ANDA APPROVALS |  | FD NOTABLE ANDA APPROVALS |\n| DATE | Generic Name | RLD | Indication* |\n| 10/2017 | Sodium acetate injection | Sodium Acetate | Hyponatremia |\n| 2/2018 | Glatiramer acetate injection pre-filled syringe | Copaxone | Multiple sclerosis |\n| 3/2018 | Cinacalcet HCl tablets | Sensipar | Hyperparathyroidism |\n| 4/2018 | Everolimus tablets | Zotress | Transplant rejection |\n| 4/2018 | Colesevelam HCI tablets | Welchol | Hypercholesterolemia |\n| 5/2018 | Tadalafil tablets | Cialis | Erectile dysfunction |\n| 6/2018 | Buprenorphine HCL and Naloxone sublingual film | Suboxone | Opioid dependence |\n| 8/2018 | Epinephrine autoinjector | EpiPen | Allergic reactions and anaphylaxis |\nFDA\n*Indication is truncated from full product labeling"
+        },
+        "mode": "hybrid"
+      },
+      {
+        "corpus_id": 425,
+        "score": 0.65,
+        "payload": {
+          "corpus_id": 425,
+          "doc_id": "medicine_vaccine_book",
+          "page_number_in_doc": 226,
+          "markdown": "Courts and Pharmaceutical Patents: From Formalist Positivism to the...\nfunctioning of the IP system is extremely reliant on the role of courts. As stated before, this is less about individual biographies of adjudicctrr/aatommeesssuusssss people and more about a judicial system based on silos and typically reluctant to commit to applying law in a more comprehensive manner, even in light of such socio-economic circumstances. This has been moreover a case where a hesitant and absent role of the Judiciary to address IP and access to medicines issues has directly impacted the possibility of implementing access to medicines policies, even if at first glance this seems to not be a case on patents or competition. Importantly, the argument of how price differentiation by Roche was only being possible due to the complex web of various litigations had indeed been brought to courts, but the decisions overall preferred to interpret the facts in a much more limited way.\n5 The Sofosbuvir Case in Brazil\nSofosbuvir-sold under the brand name Sovaldi by pharmaceutical multinational company Gilead Sciences-is a key medicine for the treatment of Hepatitis C, for decades an incurable disease. It has been deemed a long-waited game changer for the treatment of the disease. The utilization of direct-acting antivirals (DAAs) such as Sofosbuvir, in combination with other drugs, 69  is able to provide a cure in a very high percentage of cases (over 95%), and also contains a drastic reduction of collateral effects in comparison with the most utilized treatment for decades until then, based on inter-venous use of Interferon. Since its launch, Sofosbuvir has been a major commercial success for Gilead around the world, with estimations of billions of dollars in profits, largely superseding its overall investments in R&D by any possible account. 70\nThe major global concern on Sofosbuvir has been the fact that it is extremely costly in developed countries and in the majority of middle-income countries. It has been reported that the 12-week treatment has cost up to US$84.000 in the United States. In countries with generic offer, such as those coming from Egyptian generic company Pharco Pharmaceuticals, the same treatment can be provided for as low as US$300. 71 Importantly, Egypt did not grant the patent on Sofosbuvir, and Gilead\n69 Combinations include sofosbuvir with ledipasvir, velpatasvir, simeprevir and/or dataclasvir. Dataclasvir is patented by Bristol Meyer Squibb (BMS), while ledipasvir and velpatasvir have also been patented by Gilead. Other companies similarly have DAAs placed in markets and more are in the pipeline of new drugs.\n70 According to an estimation by Hep C Coalition, a patient's of hepatitis C advocacy group, in the period 2013-2018 the drug generated a profit of around US$25.8 billion. Nonetheless, access to\nSofosbuvir globally was still extremely reduced due to pricing, patents and registration delays.\n71 See: httpp//wwwaaaaeeeeeeeeeeeeee//o/ antooraaaaaaaaososss//oorreteeee"
+        },
+        "mode": "hybrid"
+      },
+      {
+        "corpus_id": 1210,
+        "score": 0.41815858612252566,
+        "payload": {
+          "corpus_id": 1210,
+          "doc_id": "FDLI_FDA_CDER_PCavazzoni",
+          "page_number_in_doc": 9,
+          "markdown": "Accelerated Approval Tradeoff: Speed to Meet Unmet Need vs. Certainty About Clinical Benefit\nSerious and life-threatening diseases without adequate therapies\nChallenges:\nAbility to identify a surrogate or intermediate clinical endpoint that predicts a clinically meaningful outcome\nRequires sufficient understanding of pathogenesis\nLimitations of animal models\nPotential advantages:\nStreamlined development\nGreater access as/if benefit is confirmed\nConfirmatory trials:\n- Postmarketing trials required to verify and describe drug's clinical benefit\n- Address remaining uncertainty of surrogate endpoint's relation to clinical benefit"
+        },
+        "mode": "hybrid"
+      },
+      {
+        "corpus_id": 1913,
+        "score": 0.35,
+        "payload": {
+          "corpus_id": 1913,
+          "doc_id": "CDER_Office_of_Surveillance_and_Epidemiology_2017_Update",
+          "page_number_in_doc": 10,
+          "markdown": "Can Social Media Generate Signals?\nDrug Saf (2014) 37:343-350\nDOI 10.1007754026-01140055555\nARIGINAL RESEARCH ARTICLE\n|  | Pharmaceutical |\n| Digital Drug Safety Surveillance: Monitoring Products in Twitter |  |\n| Clark C. Freifeld John S. Brownstein Christopher M. Menone Wenjie Bao Ross Filice Taha Kass-Hout Nabarun Dasgupta |  |\n| English-language Twitter posts medical products mentioning 23 | Author's conclusion: |\n|  | \"Patients reporting AEs on Twitter |\n| Identified posts resembling adverse events (proto-AEs) | showed a range of sophistication |\n| Vernacular internet terms | when describing their experience. |\n| translated to MedDRA | Despite the public availability of these |\n| Terms aggregated by MedDRA SOC | data, their appropriate role in pharmacovigilance has not been |\n| 4,401 proto-AEs identified | established. Additional work is needed |\n| High correlation with FAERS at SCO level | to improve data acquisition and |\n|  | automation.\" |\n| Source: Freifeld et al. Drug Saf 2014; 37:343-350 |  |"
+        },
+        "mode": "hybrid"
+      },
+      {
+        "corpus_id": 2214,
+        "score": 0.3405754804380345,
+        "payload": {
+          "corpus_id": 2214,
+          "doc_id": "NASEUAworkshop21_PCavazzoni_forposting",
+          "page_number_in_doc": 11,
+          "markdown": "FDA\nLessons Learned Evidence Generation The value of master protocols: ACTIV-1 Immune Modulators The ACTIV-1 master protocol iPell test promising immune modulator compounds, class of drugs that help minimize the RECOVERY trial design ACTIV-2 Outpatient Monocional Antibodies and Other Therapies No additional treatment ELIGIBLE PATIENTS Lopinavir-titonvii 400/100 mg bd PO for 10 days OUTCOMES Admitted hospital Primary: 28-day mortality ACTIV-3 2. Proven or suspected SARS- CoV-2 infection R Dexamethasone mg od PO/IV for 10 days Secondary: Duration of hospitalisation Mechanical ventilation death Inpatient Monocional Antibodies and Other Therapies Hydronychloroquine See protocol for dosing ACTIV-3 protocols are Phase 3 randomized, placebo-controled trials testing multiple therapies, beginning with monocional Convalescent plasma ACTIV-4 Control Azithromycin 500 mg od PO/IV for 10 days Antithrombotics ACTIV-5 Big Effect Trial"
+        },
+        "mode": "hybrid"
+      }
+    ],
+    "verification": {
+      "ok": true,
+      "confidence": 0.95,
+      "reason": "heuristic_support"
+    },
+    "answer": "Réponse\nLa réponse à la question « Y a-t-il un signal hépatique émergent associé au médicament ? » semble être mentionnée dans le document DDI_Medication_Errors_CE_March_2020_DMEPA_and_ISMP_combined_slides_FINAL, page 72.\n\nSource principale\n- Document : DDI_Medication_Errors_CE_March_2020_DMEPA_and_ISMP_combined_slides_FINAL\n- Page : 72\n- Corpus ID principal : 805\n\nExtrait\nAMGEN 60 mg/mL Injection -For Subcutaneeus Use Only. Coherus. UDENYCA pegfilgrastim-cbav Injection 0.6 mL mg/ mg 0.5 mL Single-Dese Prefited Syringe Pegylated Recombiinan MethionylHuman Granulocyte Colony Stimdlatnng Factor PEG-mmetUGG-SFF derived from É. cok One mg 10 ml single-dose Prefilld Syringe For Subcutaneous Use Sterite Solutice- No Presenvative 25 ISMP ADVANCING MEDICATION SAFETY July 18, 2019 Volume 24 Issue 14 Acute Care SCMPMedication Safety Alert! R R Edunation tha Uialthaara Communitu Abaui Cala Madination Denationn Your Reports at Work SAFETY briefs New recommendations to improve drug allergy capture and clinical decision support Prolia-Udenyca look-alike update. We continue to receive reports about potential look-alike mix-ups between cartons of PROLIA (denosumab; Amgen), an osteo- porosis drug, and UDENYCA (pegfilgrastim- cbqv; Coherus BioSciances), biosimilar leukocyte growth factor associated with the reference pegfilgrastim product, NEULASTA. The US Food and Drug Administration (FDA) initially approved Prolia in 2010. Udenyca was approved in November 2018, and since its launch in January, we have received 12 reports of potential mix-ups. None of the reports hav...\n\nConfiance\n0.95\n\nAutres résultats récupérés\n- corpus 1076\n- corpus 2051\n- corpus 851\n- corpus 1142\n- corpus 425\n- corpus 1210\n- corpus 1913\n- corpus 2214\n\nRésumé métier:\nTemplate: EMA_rapid_safety_update_v2\n\n- signal_type: hepatic\n- molecule: NVG-047\n- effect: None\n- date_range: 2022-03-01:2024-03-01\n- meddra_codes: [10019663, 10067125, 10001551, 10003481, 10072268]\n- count: 47\n- serious_pct: 66\n- trend: [6, 9, 14, 18]\n- pseudonymized: True",
+    "decision": "answer_with_review",
+    "iterations": 0
+  }
+}

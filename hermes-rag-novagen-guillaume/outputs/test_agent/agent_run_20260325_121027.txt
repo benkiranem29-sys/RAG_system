@@ -1,0 +1,41 @@
+Timestamp: 2026-03-25T12:10:27
+Config: configs/default.yaml
+Query: Pour la molécule NVG-047, identifier tous les ICSRs reçus au cours des 24 derniers mois rapportant une atteinte hépatique de grade 3 ou 4 selon le CTCAE, évaluer s’il existe un signal de sécurité émergent selon les critères CIOMS VIII, puis générer un draft de notification rapide à l’EMA si le seuil d’alerte est atteint.
+Mock VDR: False
+
+DECISION:
+answer_with_review
+
+ANSWER:
+Réponse
+La réponse à la question « Pour la molécule NVG-047, identifier tous les ICSRs reçus au cours des 24 derniers mois rapportant une atteinte hépatique de grade 3 ou 4 selon le CTCAE, évaluer s’il existe un signal de sécurité émergent selon les critères CIOMS VIII, puis générer un draft de notification rapide à l’EMA si le seuil d’alerte est atteint. » semble être mentionnée dans le document DDI_Medication_Errors_CE_March_2020_DMEPA_and_ISMP_combined_slides_FINAL, page 42.
+
+Source principale
+- Document : DDI_Medication_Errors_CE_March_2020_DMEPA_and_ISMP_combined_slides_FINAL
+- Page : 42
+- Corpus ID principal : 772
+
+Extrait
+Example of Progression from Nonserious Event to SERIOUS FDA DMEPA performs risk assessment, notifies FDA review division and company R+ Griy Bloxiverz Vazculep NEC 7501 000 32 Vazculep (Phenylophrine HCI Injection. USP) NOC 7501 4-000-33 Bloxiverz" (Neostigmine Methylsulfate Injection, USP) Company issues safety alert, distributes stickers, prepares to revise labeling Report warning of potential look-alike container and cartons First serious report received (patient received wrong drug) Labels and labeling urgently revised Multiple reports of "near miss" 10 mmgi10 rei. (I mmgamm SO mmgss ml. (1C mmgle 50 mg/5 mL (10 mg/mL. 5 mll Vid Fer intevensas lise Mast Bs Dituted 10 mg/10 mL (1 mg/mL) For lintrvanouus Use 10 mL, Mutiple Doen Vill Re Onlyy
+
+Confiance
+0.85
+
+Autres résultats récupérés
+- corpus 776
+- corpus 793
+- corpus 796
+- corpus 400
+
+Résumé métier:
+Template: EMA_rapid_safety_update_v2
+
+- signal_type: hepatic
+- molecule: NVG-047
+- effect: None
+- date_range: 2022-03-01:2024-03-01
+- meddra_codes: [10019663, 10067125, 10001551, 10003481, 10072268]
+- count: 47
+- serious_pct: 66
+- trend: [6, 9, 14, 18]
+- pseudonymized: True

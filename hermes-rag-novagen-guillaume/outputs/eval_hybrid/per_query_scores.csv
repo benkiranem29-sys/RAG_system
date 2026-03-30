@@ -1,0 +1,201 @@
+query_id,query,mode,ndcg_at_5,top_5,n_relevant_docs
+0,In which year were the Kefauver-Harris Amendments passed to make randomized controlled trials the standard for evaluating clinical efficacy?,hybrid,0.944848,"[69, 1710, 1942, 70, 1198]",2
+1,FDA meeting response times before and during pandemic surge,hybrid,0.63093,"[2217, 2221, 2268, 1212, 727]",1
+2,Explain the factors contributing to the reduction in Refuse to Receive rates for ANDAs under GDUFA II compared to GDUFA I.,hybrid,0.469279,"[1127, 154, 158, 1208, 963]",3
+3,effect of modifications to the FDA's 503B bulk substances list on availability of compounded medications for patients,hybrid,0.639945,"[1870, 1861, 1872, 1908, 1874]",7
+4,Does the Bolar exception help reduce the time it takes for generic drugs to reach the market after a patent expires?,hybrid,1.0,"[333, 344, 331, 337, 336]",16
+5,management of categorical laboratory results in CDISC-SEND data submissions,hybrid,0.469533,"[1849, 1797, 1830, 1810, 1833]",6
+6,Identify the FDA programs focused on enhancing access to generic medications and explain how these initiatives connect with actions taken to address the opioid epidemic.,hybrid,0.0,"[2005, 2050, 995, 1998, 1]",6
+7,Contrast Anne-Emanuelle Birn's critique of structural determinants in public health with a hypothetical proponent of purely biomedical interventions.,hybrid,1.0,"[1549, 1553, 1594, 1619, 1612]",1
+8,Examine how the FDA's 2017 regulatory decisions and approaches to patient counseling aligned with the changing trends in opioid overdose fatalities.,hybrid,0.0,"[1184, 866, 1, 977, 1979]",2
+9,What distinguishes the approaches of proactive risk assessment during drug development from postmarket surveillance in mitigating medication errors?,hybrid,0.306574,"[767, 766, 759, 802, 736]",2
+10,Explain how the tiered structure of evidence in biosimilar approval ranks various study components and what this means for clinical application.,hybrid,0.699215,"[2045, 2025, 2040, 2046, 2044]",5
+11,Why is there a higher reliance on expedited approval mechanisms in the development of treatments for rare diseases compared to those for more prevalent conditions?,hybrid,0.277273,"[2248, 1611, 2236, 2228, 2251]",8
+12,Was there a rise in opioid-related overdose fatalities in the United States from 2000 to 2015?,hybrid,0.772736,"[840, 2017, 1986, 990, 1937]",4
+13,How do past performance data influence the development of future regulatory approaches for approving generic drugs?,hybrid,0.0,"[731, 550, 708, 704, 580]",7
+14,Analyze the role of international regulatory collaboration in addressing challenges within the generic drug industry.,hybrid,0.39038,"[917, 545, 574, 80, 1655]",4
+15,patterns in SEND usage growth for investigational new drug applications from 2017 to 2019,hybrid,0.118613,"[1835, 1837, 1813, 1819, 1839]",2
+16,Compare the impact of FDAAA 2007 requirements and the 21st Century Cures Act on postmarket drug safety monitoring practices in terms of regulatory actions and surveillance flexibility.,hybrid,1.0,"[1934, 1942, 766, 27, 17]",1
+17,"According to FDA guidelines, what is the required format for displaying the strength of a small volume parenteral drug on its label?",hybrid,0.63093,"[1905, 750, 745, 762, 746]",1
+18,Determine the FDA team tasked with detecting frequent SEND data problems and assisting reviewers in effectively utilizing the datasets.,hybrid,0.826235,"[1819, 1794, 1813, 1846, 1791]",2
+19,How many RPD Priority Review Vouchers were awarded by September 2016?,hybrid,1.0,"[2244, 2242, 2243, 935, 2252]",1
+20,Were stakeholder insights used by the FDA in developing the 2018 REMS Resources Portal as a centralized information hub?,hybrid,1.0,"[225, 1932, 226, 1935, 233]",1
+21,How do the concentration-related risks of remdesivir and Propoven 2% differ in medication safety challenges during the pandemic?,hybrid,1.0,"[796, 2224, 772, 1575, 803]",1
+22,FDA requirements for proving biosimilar interchangeability through switching study methodology,hybrid,0.921824,"[2040, 2034, 2038, 2031, 2285]",13
+23,"What specific workshops and forums has the FDA conducted to tackle issues in generic drug development, and what were their individual areas of emphasis?",hybrid,0.63093,"[1153, 722, 710, 700, 734]",1
+24,Analyze trends in NDA and BLA approval rates from 2010 to 2019 and their implications for regulatory efficiency,hybrid,0.146068,"[1786, 2168, 1015, 1789, 1769]",5
+25,What steps does the FDA take to ensure biosimilar products are safe and effective before approval?,hybrid,0.0,"[2040, 2037, 2046, 2042, 2045]",6
+26,Examine how differentiating between pharmacist-performed substitution and physician-directed switching influences patient availability and uptake of biosimilar treatments.,hybrid,0.553146,"[2040, 2038, 2034, 1227, 337]",6
+27,"What are the FDA's key initiatives introduced between 2009 and 2018 to address medication errors and opioid-related public health challenges, and what specific measures do they include?",hybrid,0.0,"[2173, 2197, 63, 822, 1972]",7
+28,Explain the regulatory differences between biosimilar and interchangeable biologic products according to the U.S. FDA.,hybrid,0.0,"[2037, 2283, 2039, 2036, 2040]",7
+29,"What measures were introduced to address biologics contamination issues in the early 1900s, and how did these developments shape the FDA's regulatory power in ensuring drug safety?",hybrid,0.765361,"[107, 109, 72, 81, 2269]",3
+30,Analyze the implications of the FDA's CBD Work Plan on future cannabis product regulations.,hybrid,0.606249,"[1106, 1111, 1113, 176, 180]",5
+31,Analyze how the implementation of the 21st Century Cures Act influenced CDER's regulatory strategies and drug development initiatives in 2017 and 2018.,hybrid,0.362029,"[1942, 1959, 2152, 1958, 1961]",8
+32,List the specialized therapeutic offices within the Office of Regulatory Operations and describe the shared pharmacology and toxicology support structure,hybrid,1.0,"[1777, 1778, 714, 2111, 695]",1
+33,Examine the patterns in global first-in-the-world drug approvals and explore the reasons behind the United States' leading role relative to the European Union and Japan.,hybrid,0.0,"[581, 1765, 556, 555, 1004]",9
+34,DSCSA requirements for prescription drug traceability 2023,hybrid,0.28026,"[245, 2115, 1192, 242, 279]",17
+35,Compare the economic and ethical approaches to addressing antimicrobial resistance in terms of their focus on individual versus collective responsibilities.,hybrid,0.0,"[1378, 1623, 1518, 1630, 1622]",7
+36,What factors contribute to the fragility of the pharmaceutical supply chain for sterile injectable drugs in the United States?,hybrid,0.726229,"[1034, 1272, 193, 253, 264]",3
+37,Identify the main elements of the REMS program and explain how each contributes to maintaining medication safety,hybrid,0.39038,"[226, 981, 1932, 828, 233]",4
+38,U.S. regulatory data protection duration for biologics,hybrid,0.0,"[1000, 2151, 383, 2150, 1762]",5
+39,Examine the role of visual presentation in shaping consumer beliefs about drug effectiveness based on the described research initiatives.,hybrid,0.205677,"[1581, 2124, 1662, 759, 2146]",7
+40,How do the focus and distribution of Sentinel ARIA analyses differ between 2016 and 2017 in terms of analysis levels?,hybrid,1.0,"[209, 1920, 205, 1917, 1175]",1
+41,components totality evidence approach biosimilar approval,hybrid,0.73375,"[2046, 2045, 2040, 2292, 2203]",11
+42,impact of outdated OTC monograph system on drug innovation and safety,hybrid,0.826235,"[1956, 1181, 541, 516, 545]",2
+43,EU small molecule data exclusivity duration,hybrid,1.0,"[386, 389, 392, 398, 550]",1
+44,Identify the number of New Molecular Entities approved by CDER in fiscal year 2019 that received priority review.,hybrid,0.771504,"[1784, 1759, 2252, 1013, 1786]",3
+45,In what ways has the FDA modified its regulatory approach to support medical innovation while ensuring patient safety amid fast-evolving technologies such as gene therapy and digital health solutions?,hybrid,0.360055,"[2305, 100, 1954, 72, 95]",9
+46,List the key stakeholders involved in transforming the clinical research system to be more patient-centered and efficient.,hybrid,0.213986,"[78, 80, 1204, 1964, 1215]",5
+47,What impact did the 21st Century Cures Act have on the FDA's post-market drug safety surveillance practices in 2017?,hybrid,1.0,"[1942, 1934, 207, 72, 67]",2
+48,"What enhancements did GDUFA II implement to streamline the generic drug approval process, and how do these changes impact the roles and obligations of both sponsors and the FDA?",hybrid,0.300785,"[1207, 724, 1164, 960, 150]",24
+49,How did the U.S. approval rate for new active substances compare to the EU and Japan in 2018?,hybrid,1.0,"[1760, 999, 2149, 556, 555]",1
+50,Identify the nonclinical study modules that will be subject to FDA Technical Rejection Criteria upon submission of standardized data using CDISC-SEND.,hybrid,0.345191,"[1849, 1839, 1833, 1830, 1841]",5
+51,What percentage of drug approvals in 2020 were for orphan drugs?,hybrid,0.386853,"[2250, 2249, 1765, 2248, 1225]",1
+52,Does the FDA prioritize early manufacturer notification as part of its strategy to address drug shortages?,hybrid,0.319631,"[1271, 1199, 1205, 1033, 198]",2
+53,What type of packaging is the FDA considering to restrict the distribution of opioids to suitable short-term amounts?,hybrid,1.0,"[2179, 2175, 1052, 1048, 1058]",7
+54,"How could Mass Drug Administration in the Greater Mekong Subregion potentially contribute to the development of drug resistance, even though it aims to eliminate malaria?",hybrid,0.101042,"[1727, 1729, 1728, 1744, 1724]",8
+55,FDA biosimilar approval process requirements 351(k) pathway,hybrid,0.684352,"[2044, 2045, 2290, 2295, 2046]",18
+56,Summarize the key strategies the FDA implemented to balance rapid treatment access with public safety during the pandemic.,hybrid,0.0,"[1234, 2082, 2275, 2085, 2305]",15
+57,How might the integration of decentralized clinical trials and digital health technologies reshape patient accessibility and data integrity in future drug development?,hybrid,0.264068,"[2308, 2309, 2305, 1201, 2310]",2
+58,Explain how the integration of the Sentinel Initiative and IMEDS program contributes to improved post-market drug safety monitoring.,hybrid,0.726229,"[1925, 207, 1776, 208, 206]",3
+59,trends in opioid crisis prescription and synthetic drug overdose fatalities,hybrid,0.470365,"[990, 1986, 840, 2017, 1086]",11
+60,international exhaustion vs. national exhaustion in pharmaceutical affordability,hybrid,0.63579,"[599, 626, 597, 592, 600]",12
+61,Which long-acting treatment for opioid use disorder did CDER recently approve to enhance patient adherence?,hybrid,1.0,"[1951, 1184, 1013, 50, 1012]",1
+62,contrasting clinical investigator and IRB compliance trends in FDA warning letters 2014-2017,hybrid,1.0,"[2113, 2118, 1259, 237, 175]",1
+63,Enumerate the additional evidence requirements that distinguish interchangeable biosimilars from standard biosimilars and explain their clinical significance.,hybrid,1.0,"[2040, 2037, 2036, 2039, 2030]",8
+64,Are all prescription drugs required to have a unique product identifier under the DSCSA regulations effective in 2023?,hybrid,0.1275,"[245, 247, 266, 1192, 242]",6
+65,What role did the Sekine et al. analysis play in shaping the shift from the FDAAA 2007 requirements to the provisions of the 21st Century Cures Act?,hybrid,1.0,"[1934, 1942, 1918, 17, 1010]",1
+66,Compare the requirements for StudyName attribute in define.xml with the sponsor's study identifier in eCTD Module 4 folder structure for FDA submissions.,hybrid,1.0,"[1800, 1797, 1838, 1799, 1845]",1
+67,What factors complicate the assessment of the prolonged safety of CBD products in humans?,hybrid,0.684352,"[1107, 1104, 1111, 765, 1108]",5
+68,"How has the FDA's approach to drug shortages evolved from 2011 to the present, and what factors have contributed to improvements in drug availability?",hybrid,0.16958,"[199, 2189, 1090, 197, 2186]",6
+69,"Did the FDA require postmarket studies only after determining that existing surveillance systems were insufficient, as mandated by Section 905?",hybrid,1.0,"[1918, 1942, 18, 1934, 767]",1
+70,pharmaceutical manufacturing innovation regulatory efforts 2017,hybrid,0.131205,"[2264, 916, 1165, 516, 1024]",5
+71,Compare the causes and impacts of shortages for cisplatin and carboplatin in oncology treatment.,hybrid,0.753698,"[1036, 1274, 1037, 1275, 1273]",4
+72,How do patent linkage and data exclusivity differ in their impact on generic drug approval and access to affordable medicines?,hybrid,0.0,"[547, 578, 545, 556, 543]",5
+73,Describe the main elements of the shared accountability framework established in GDUFA II to enhance the generic drug approval process.,hybrid,0.364029,"[719, 721, 1164, 952, 150]",4
+74,FDA regulatory framework for biosimilar and interchangeable biological products,hybrid,0.094413,"[2037, 2040, 2206, 2285, 1206]",4
+75,List the FDA's five Moral Imperatives and specify which ones directly relate to public engagement versus internal regulatory processes.,hybrid,1.0,"[97, 1, 1138, 99, 1383]",1
+76,Do the FDASIA electronic submission mandates for nonclinical studies apply equally to NDAs and commercial INDs?,hybrid,0.247924,"[1837, 1827, 1836, 882, 75]",4
+77,Explain the factors considered by regulatory agencies when evaluating drug names for potential confusion risks.,hybrid,0.850834,"[740, 816, 738, 810, 739]",18
+78,Explain how the hierarchical pyramid model supports the FDA's biosimilar approval process.,hybrid,0.826235,"[2045, 2042, 2040, 2037, 2295]",2
+79,Are all juvenile animal toxicity studies submitted to the FDA required to comply with SEND standards?,hybrid,0.820782,"[1829, 1841, 1838, 1843, 1840]",7
+80,Explain how the FDA's Office of Generic Drugs improved communication and transparency with stakeholders in 2018.,hybrid,0.485229,"[1148, 941, 714, 1170, 724]",7
+81,opioid crisis trends synthetic vs prescription opioids 2000 to 2022,hybrid,0.469279,"[48, 990, 2017, 840, 1986]",3
+82,List the common data quality issues in nonclinical submissions using CDISC-SEND standards that affect regulatory review and data analysis,hybrid,0.146068,"[1849, 1813, 1833, 1797, 1824]",7
+83,What specific violation did the FDA use as evidence of inadequate executive oversight in pharmaceutical manufacturing?,hybrid,0.242076,"[2274, 2108, 1265, 1260, 1040]",3
+84,FDA Sentinel Initiative signal detection methods limitations,hybrid,1.0,"[214, 207, 215, 206, 1924]",1
+85,How might regulatory changes under PDUFA VI impact the efficiency of drug development programs in the pharmaceutical industry?,hybrid,0.1275,"[1769, 2159, 1009, 1198, 1200]",5
+86,What portion of ANDAs were rejected in FY2018 during GDUFA II?,hybrid,1.0,"[1127, 928, 139, 956, 1132]",1
+87,Explain how the use of color and typography in medication labeling influences the likelihood of medication errors.,hybrid,0.654809,"[755, 744, 753, 752, 736]",16
+88,What are the key components and objectives of the FDA's Sentinel Initiative for postmarket drug safety surveillance?,hybrid,0.853932,"[207, 208, 206, 1922, 217]",9
+89,Identify the main reasons for Refuse-to-Receive decisions in Abbreviated New Drug Applications submitted to the FDA.,hybrid,0.0,"[154, 158, 704, 131, 935]",3
+90,Determine the number of months that elapsed between the initial FDA workshop on opioid packaging and the cutoff date for submitting stakeholder feedback to the public docket.,hybrid,0.693426,"[2175, 1058, 1048, 1975, 1972]",2
+91,Explain how interdisciplinary collaboration contributes to regulatory consistency in drug approval processes.,hybrid,0.0,"[2245, 918, 101, 703, 1165]",5
+92,Is quality control the primary factor behind most U.S. drug shortages between 2013 and 2017 according to the data?,hybrid,0.606249,"[1027, 2280, 2279, 2189, 1033]",6
+93,How many months apart are the implementation dates for SEND requirements for cardiovascular and respiratory safety pharmacology studies when comparing NDAs/BLAs to commercial INDs?,hybrid,1.0,"[1837, 1827, 1838, 1843, 1839]",2
+94,What impact has the introduction of GDUFA had on the effectiveness and standards of generic drug submissions in the U.S.?,hybrid,0.0,"[724, 704, 717, 1207, 925]",11
+95,injectable medications compared to solid oral formulations in terms of initial approval success rates FDA GDUFA,hybrid,1.0,"[1132, 138, 913, 1148, 724]",1
+96,"What factors could explain the rapid increase in formal meeting requests between 2014 and 2017, and what implications does this have for FDA resources?",hybrid,0.118613,"[2217, 1008, 1773, 2160, 2221]",2
+97,Compare general SEND requirements with Technical Rejection Criteria standards for nonclinical submissions,hybrid,1.0,"[1839, 1823, 1834, 1840, 1841]",1
+98,"Compile a list of drug name similarity assessment tools referenced in the FDA's risk management framework, including their evaluation criteria and application scopes.",hybrid,0.5,"[741, 2292, 229, 2203, 16]",1
+99,Has South Africa ever granted a compulsory license for medicines despite having laws that permit it?,hybrid,0.632754,"[652, 654, 291, 651, 650]",4
+100,Explain how the FDA's research efforts on prescription drug promotion may influence the development of future regulatory policies.,hybrid,0.168128,"[60, 837, 1246, 2146, 983]",4
+101,FDA enhancements to REMS programs 2017 2018 efforts,hybrid,0.213986,"[981, 225, 828, 707, 1931]",9
+102,"How do submission patterns of ANDAs in 2017 compare to regulatory actions in 2018, and what does this reveal about the FDA review timeline?",hybrid,0.386853,"[148, 143, 129, 1132, 1175]",1
+103,Identify the categories of FDA inspections carried out at drug compounding facilities and specify the numbers provided for each type in the text.,hybrid,1.0,"[1882, 1903, 2114, 1304, 1285]",1
+104,Which rare conditions had therapies approved by the FDA from 2018 to 2021?,hybrid,0.469279,"[1226, 2248, 2236, 2237, 1225]",3
+105,Describe how the COVID-19 pandemic influenced the adoption of decentralized clinical trial models and their role in modernization efforts.,hybrid,0.49126,"[1228, 2305, 2213, 2309, 2308]",5
+106,Calculate the percentage point increase in ANDA review completion rate achieved by the FDA in fiscal year 2015 compared to the original performance goal.,hybrid,0.413117,"[148, 114, 972, 932, 1132]",2
+107,Describe the impact of incorrectly populating LBSTRESN in SEND datasets on the accuracy of data interpretation during regulatory evaluations.,hybrid,0.63093,"[1797, 1810, 1819, 1809, 1827]",1
+108,India Bolar exception provision scope,hybrid,0.726229,"[342, 341, 337, 339, 343]",3
+109,FDA regulatory incentives for abuse-deterrent opioid formulations,hybrid,0.485229,"[2011, 835, 982, 2008, 2002]",16
+110,How do facility fee obligations for small businesses compare to those for larger companies under GDUFA II?,hybrid,0.63093,"[965, 1161, 961, 964, 1950]",1
+111,In what ways could the existing healthcare payment system play a role in the rise of opioid misuse across the United States?,hybrid,0.0,"[1098, 1053, 2096, 2197, 59]",3
+112,What steps does the FDA take to ensure the safe development and regulation of opioid medications while promoting innovative pain treatments?,hybrid,0.16958,"[1982, 1092, 980, 1979, 829]",9
+113,prescription drugs included vs excluded under DSCSA,hybrid,0.0,"[279, 1192, 247, 242, 392]",2
+114,What are the key differences between stand-alone drug development and biosimilar development in terms of clinical evaluation requirements?,hybrid,1.0,"[2046, 2024, 2025, 2045, 2047]",22
+115,List the key milestones related to naloxone's over-the-counter approval mentioned between December 2018 and January 2019.,hybrid,0.0,"[1184, 2050, 2072, 2078, 1070]",1
+116,Explain the symbolism of the three interlocking arrows in FDA's regulatory framework,hybrid,0.0,"[1140, 1117, 721, 101, 2259]",1
+117,"How does the Bayesian hierarchical model adjust hazard ratios in smaller subgroups compared to larger ones, and what is the impact on treatment effect interpretation?",hybrid,0.485229,"[897, 900, 860, 869, 858]",12
+118,Describe the main similarities and differences between the Oviedo Convention and the WHO governance framework in how they tackle ethical issues related to genome editing.,hybrid,0.853932,"[319, 324, 320, 328, 323]",6
+119,CDER and CBER drug shortage prevention contributions,hybrid,0.63093,"[2279, 2189, 2277, 2086, 1199]",1
+120,sterile injectable drugs vs oncology drugs production difficulties contrast,hybrid,0.234639,"[193, 1272, 1034, 1035, 1273]",3
+121,"In what ways do compulsory licensing and voluntary licensing vary in their approach to improving access to affordable medicines, and which of these approaches is more frequently adopted by developing nations?",hybrid,0.383566,"[635, 290, 652, 294, 291]",7
+122,"Describe how the FDA manages the dual challenge of preventing opioid misuse while ensuring sufficient availability of injectable opioids in medical settings, outlining the specific measures referenced in the text.",hybrid,0.0,"[2173, 2192, 2180, 2184, 1187]",19
+123,Did the FDA's 2018 Strategic Policy Roadmap eliminate the need for clinical trials in biosimilar approval processes?,hybrid,1.0,"[2206, 2294, 2034, 2046, 2292]",1
+124,What reasons explain the FDA's distinction between cannabis-derived CBD and THC versus hemp seed-derived components in its food regulatory policies?,hybrid,1.0,"[1122, 170, 1120, 173, 184]",11
+125,What visual features are prioritized in naloxone devices to support easy and immediate use during emergencies?,hybrid,0.639909,"[1073, 833, 1080, 2057, 2079]",2
+126,differences between 503A and 503B FDA drug compounding regulations,hybrid,0.668857,"[1865, 1910, 1908, 1866, 1870]",18
+127,"How did the U.S. perform relative to the EU and Japan in the launch of new active substances between 2005 and 2018, and what patterns emerge regarding their positions in the global drug market?",hybrid,1.0,"[1760, 2149, 999, 556, 555]",1
+128,Identify the scientific fields underpinning the FDA's assessment of medical products and describe the role each plays in guaranteeing the safety and effectiveness of drugs.,hybrid,0.0,"[87, 96, 1246, 180, 168]",4
+129,Contrast the mandatory submission timelines for cardiovascular safety pharmacology studies and developmental and reproductive toxicology studies under FDA's SEND standards,hybrid,0.5,"[1827, 1837, 1838, 1813, 1843]",1
+130,"How did the FDA's CDER balance urgent pandemic response with ongoing public health responsibilities, and what strategies were prioritized?",hybrid,0.33916,"[2082, 2091, 64, 1958, 2219]",5
+131,Explain the implications of the FDA's Quality Management Maturity program for pharmaceutical manufacturing practices.,hybrid,0.616434,"[2261, 1213, 1214, 2263, 2266]",7
+132,Did the decline in RTR rates under GDUFA II primarily result from reduced scientific deficiencies rather than procedural ones?,hybrid,1.0,"[1127, 154, 158, 1710, 1149]",1
+133,What legal provision prevents CBD and THC from being added to food products despite hemp sourcing?,hybrid,0.659002,"[1122, 170, 173, 1120, 1104]",2
+134,Outline the key factors reviewers assess to determine whether differences in excipient use between a generic drug and the Reference Listed Drug impact safety.,hybrid,0.446854,"[677, 668, 674, 676, 659]",12
+135,Contrast proper and improper file naming conventions in SEND study submissions as outlined by FDA requirements,hybrid,0.234639,"[1797, 1845, 1799, 1841, 1826]",3
+136,Are there CRISPR-related patents permitted in the United States for human germline editing that would be denied in Europe due to ethical concerns?,hybrid,0.165209,"[316, 328, 312, 302, 325]",8
+137,Identify the tool found to be practical for improving REMS implementation after a drug has been approved.,hybrid,0.944848,"[225, 226, 233, 224, 1931]",2
+138,How do Bayesian hierarchical models improve the precision of intervals in subgroup analysis compared to traditional methods?,hybrid,0.684352,"[869, 877, 878, 902, 897]",6
+139,FDA CDER strategic modernization efforts in drug development lifecycle oversight,hybrid,0.0,"[1215, 1953, 908, 1959, 2089]",1
+140,How does the transition to a risk-based inspection approach under FDASIA impact when the FDA communicates facility compliance information?,hybrid,1.0,"[961, 1903, 96, 18, 1836]",1
+141,Explain how the FDA balances regulatory oversight with ensuring patient access to medications during public health crises.,hybrid,0.0,"[1907, 73, 1881, 820, 1187]",11
+142,How does the FDA support the development of complex generic drugs and what role do Product-Specific Guidances play in this process?,hybrid,1.0,"[731, 725, 938, 958, 135]",1
+143,"What determines whether SEND compliance is necessary for nonclinical study submissions, and how do these determinants shape the approach to submitting study data?",hybrid,0.528096,"[1833, 1843, 1838, 1837, 1840]",14
+144,Contrast the submission criteria for a complete ts.xpt file and a minimal ts.xpt file in FDA electronic submissions for nonclinical study data.,hybrid,0.63093,"[1848, 1845, 1831, 1841, 1799]",1
+145,FDA approach to evaluating excipient safety through bridging justifications,hybrid,0.853932,"[676, 679, 674, 668, 681]",20
+146,In what ways does the FDA's comprehensive strategy respond to the multifaceted challenges of the opioid epidemic at various societal levels?,hybrid,0.0,"[2173, 54, 2192, 829, 1984]",8
+147,What steps did the FDA's Office of Generic Drugs take by 2018 to enhance transparency and stakeholder communication within the generic drug program?,hybrid,0.146068,"[1170, 141, 941, 1148, 2007]",9
+148,In what ways does the FDA integrate patient-specific considerations and broader public health consequences when shaping its regulatory approach to opioids?,hybrid,0.553146,"[983, 837, 2192, 2173, 1094]",26
+149,Provide a summary of how the Coronavirus Treatment Acceleration Program supported the evaluation of clinical trials throughout the pandemic.,hybrid,0.63093,"[2220, 1223, 2276, 2085, 2305]",1
+150,Analyze the implications of discrepancies between textual data and visual representations in regulatory reporting accuracy.,hybrid,0.0,"[771, 2132, 901, 770, 1111]",1
+151,What considerations could affect the FDA's decision when assessing bulk drug substances for placement on the 503B eligibility list?,hybrid,0.868795,"[1870, 1861, 1872, 1908, 2044]",15
+152,What structural features of the FDA's organizational hierarchy support integrated medication error prevention and risk management?,hybrid,0.219221,"[758, 735, 2111, 736, 2131]",4
+153,What measures has the FDA's CDER implemented to prevent drug shortages and ensure equitable distribution during unavoidable shortages?,hybrid,0.26625,"[2086, 1230, 1199, 2277, 2279]",9
+154,"Describe the FDA's approach to promoting biosimilar development and improving regulatory effectiveness, highlighting major programs and partnerships",hybrid,0.639945,"[2206, 2294, 2205, 1206, 2207]",5
+155,"Discuss how shrinkage estimation affects interpretation of regional treatment effects in clinical trials, using the adjustment of Asia's hazard ratio in the LEADER trial as an example.",hybrid,0.101594,"[888, 877, 857, 878, 860]",8
+156,What are the key factors contributing to pharmaceutical supply chain vulnerabilities that the FDA identifies through integrated data surveillance?,hybrid,0.49126,"[1231, 2278, 1230, 2277, 2258]",9
+157,What approaches did CDER take to maintain a balance between advancing innovation and ensuring safety in drug regulation during 2017-2018?,hybrid,0.0,"[1942, 1958, 997, 52, 64]",8
+158,List the targeted initiatives launched by CDER to support rare disease innovation and their specific objectives.,hybrid,0.639945,"[2238, 2245, 2240, 2229, 1226]",9
+159,Is patient population considered when evaluating the safety of excipients in generic drug applications?,hybrid,0.749793,"[668, 677, 674, 676, 669]",7
+160,"Examine the role of expedited regulatory programs in 2017 relative to previous years in speeding up the approval of therapies for rare diseases and oncology, highlighting trends and advancements.",hybrid,0.213986,"[2255, 2153, 2252, 2251, 1764]",13
+161,number of biologic investigational new drug applications in 2019 compared to 2004,hybrid,0.0,"[2170, 1789, 2168, 1015, 1786]",1
+162,"Describe how the 2018 Farm Bill affects the FDA's regulatory authority over products derived from hemp, particularly in relation to safeguarding public health.",hybrid,0.383566,"[184, 1120, 1119, 185, 176]",6
+163,CDER regulatory enhancements influence on drug development innovation,hybrid,0.0,"[2152, 2252, 1954, 1958, 939]",1
+164,FDA opioid strategy ADF versus REMS programs,hybrid,0.246302,"[2001, 981, 828, 1187, 233]",4
+165,Is the use of novel clinical endpoints in rare disease approvals more than three times higher than in non-rare disease approvals?,hybrid,1.0,"[2231, 1225, 2236, 1013, 2248]",1
+166,Analyze how the patterns of overdose fatalities linked to synthetic opioids and heroin differed from 2010 to 2017.,hybrid,0.944848,"[1086, 2196, 840, 990, 1986]",2
+167,List the year the FDA launched the Sentinel Initiative.,hybrid,0.5,"[207, 217, 1917, 206, 218]",1
+168,conditions leading to microbial contamination in pharmaceutical compounding settings,hybrid,0.234529,"[1260, 1040, 2269, 2270, 1879]",11
+169,"List the key policies outlined for outsourcing facilities, including their associated regulations and guidance documents.",hybrid,0.654809,"[1868, 1869, 1909, 1875, 1855]",11
+170,Describe the ways in which Bayesian hierarchical models enhance the dependability of subgroup evaluations in clinical trials when contrasted with conventional approaches.,hybrid,0.146068,"[902, 860, 900, 869, 878]",8
+171,What were the major regulatory steps undertaken by the FDA's CDER during the pandemic to address new treatments as they emerged?,hybrid,0.0,"[2082, 2091, 1234, 2252, 2167]",9
+172,ethical guidelines for genome editing in human germline,hybrid,0.765361,"[323, 302, 308, 330, 327]",3
+173,Does the FDA's 351(k) pathway require Phase III pivotal trial evidence for biosimilar approval?,hybrid,0.659002,"[2044, 2046, 2045, 2043, 2028]",2
+174,Calculate the total number of countries that conducted or completed HIV drug resistance surveys or reported data according to the 2017 WHO report.,hybrid,1.0,"[1719, 1653, 1723, 1718, 1667]",1
+175,Describe the modifications CDER implemented in its meeting procedures under PDUFA VI to enhance the efficiency of interactions related to drug development.,hybrid,0.0,"[1200, 1010, 1236, 1208, 1158]",2
+176,"Analyze how the FDA's Moral Imperatives balance regulatory oversight with medical innovation, considering their historical context and ethical implications.",hybrid,0.33916,"[97, 1383, 95, 2083, 16]",12
+177,Does the FDA's approach to combating the opioid epidemic involve limiting opioid prescriptions as well as promoting therapies for pain that are not addictive?,hybrid,0.146068,"[2015, 1185, 1979, 829, 1221]",17
+178,Compare the ethical challenges of antimicrobial resistance and climate change in terms of public awareness and individual moral responsibility.,hybrid,0.684352,"[1630, 1631, 1632, 1378, 1374]",6
+179,FDA strategies for guaranteeing biosimilar safety and cost-effectiveness,hybrid,0.616434,"[2206, 2294, 2046, 2025, 2040]",9
+180,Does the FDA's nonproprietary naming system for biological products guarantee safe substitution of interchangeable biosimilars without increasing the risk of adverse outcomes?,hybrid,0.485229,"[2287, 2288, 2286, 2285, 229]",5
+181,FDA opioid crisis prevention versus treatment approaches,hybrid,0.1275,"[2097, 1973, 2061, 1067, 1046]",9
+182,Summarize points from the 2021 CGMP compliance quality system warning letter,hybrid,0.611953,"[2273, 2274, 1265, 1028, 2275]",4
+183,What are the two classification systems that the patent offices are working to align?,hybrid,1.0,"[469, 477, 468, 467, 454]",1
+184,What are the use cases of the FDA's POCA database?,hybrid,1.0,"[229, 1111, 2026, 211, 276]",1
+185,Compare ADME and genetic toxicology.,hybrid,1.0,"[680, 1946, 1195, 1335, 1829]",1
+186,"How is the FDA using RWD to study the safety and use of CBD, and what are the limitations of this approach?",hybrid,0.765361,"[1113, 1111, 2312, 1242, 1122]",3
+187,How do the core elements of the FDA Opioid Systems Model interact?,hybrid,0.649015,"[2060, 2058, 2070, 2059, 2069]",3
+188,What are the responsibilities managed by the Office of Generic Drugs of the FDA?,hybrid,0.0,"[1295, 714, 712, 925, 720]",13
+189,Explain how the FDA's Office of Generic Drugs used workshops for advancing generic drug products.,hybrid,0.613147,"[1153, 1148, 724, 710, 722]",2
+190,What are the key steps in the FDA’s KickStart program for supporting first-time users in nonclinical data submission?,hybrid,0.772736,"[1796, 1852, 1795, 1824, 1846]",4
+191,Why and how is the Principal Display Panel vital for medication safety?,hybrid,0.553146,"[745, 746, 796, 1941, 805]",7
+192,What are the approved expedited programs from 2008 to 2016 by CDER for NME?,hybrid,0.631251,"[2255, 1225, 1017, 2229, 2231]",2
+193,Summarize the steps involved in error reporting in ISMP's MERP.,hybrid,0.087032,"[779, 798, 778, 788, 777]",8
+194,What are the three conditions in Daniel Steel’s tripod model of the Precautionary Principle?,hybrid,1.0,"[1603, 1602, 1604, 316, 1605]",1
+195,Do private companies and research institutions have direct legal duties under international law to guarantee equitable access to scientific advances?,hybrid,0.785467,"[1388, 301, 1386, 636, 1390]",5
+196,Summarize how CD4 cell counts and viral load measurements monitor HIV.,hybrid,1.0,"[1710, 1709, 1706, 1708, 1719]",8
+197,Explain how did the FDA's refuse to receive percentage in FY 16 compare to FY 15.,hybrid,0.826235,"[690, 130, 1127, 156, 686]",2
+198,What is a real-life example of the FDA's effort to expand pain treatment alternatives?,hybrid,0.0,"[1980, 1185, 833, 996, 832]",2
+199,Compare FDA expedited reviews vs. rare disease initiatives on approval speed and patient access.,hybrid,0.485229,"[2255, 2252, 2254, 2248, 2229]",11
